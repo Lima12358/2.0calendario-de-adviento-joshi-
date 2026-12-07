@@ -1,0 +1,111 @@
+CALENDARIO DE ADVIENTO 2026
+==========================
+
+ARCHIVOS
+--------
+index.html     Estructura de la página.
+estilos.css    Diseño, colores, texturas y animaciones.
+script.js      Interacciones, nieve, destellos, fechas y música.
+regalos.js     Contenido editable de los 24 regalos.
+
+CÓMO SUBIRLO A UN REPOSITORIO NUEVO
+----------------------------------
+1. En GitHub, creá un repositorio nuevo llamado:
+   calendario-adviento-2026
+
+2. Subí TODOS estos archivos a la raíz del repositorio.
+   No hace falta crear carpetas.
+
+3. En Settings > Pages:
+   - Source: Deploy from a branch.
+   - Branch: main.
+   - Folder: / (root).
+   - Guardá los cambios.
+
+4. Esperá a que GitHub Pages publique el sitio.
+   La dirección tendrá esta forma:
+   https://TU-USUARIO.github.io/calendario-adviento-2026/
+
+MODO DE PRUEBA
+--------------
+En script.js buscá:
+
+  TEST_MODE: true,
+
+Con true se pueden abrir los 24 días para probarlos.
+Antes de compartir el calendario definitivamente, cambiá a:
+
+  TEST_MODE: false,
+
+Con false:
+- Los días anteriores y el día actual se habilitan.
+- Los días futuros quedan bloqueados.
+- El calendario usa las fechas del 8 al 31 de diciembre de 2026.
+
+EDITAR LOS REGALOS
+------------------
+Abrí regalos.js. Cada día tiene un número y un objeto.
+
+Ejemplo de texto:
+  8: {
+    title: "Un título",
+    type: "text",
+    paragraphs: ["Primer párrafo.", "Segundo párrafo."]
+  }
+
+Imagen:
+  9: {
+    title: "Una foto",
+    type: "image",
+    url: "https://DIRECCION-PUBLICA-DE-LA-IMAGEN",
+    alt: "Descripción de la foto",
+    caption: "Texto opcional"
+  }
+
+Video:
+  10: {
+    title: "Un video",
+    type: "video",
+    url: "https://DIRECCION-PUBLICA-DEL-VIDEO"
+  }
+
+Audio:
+  11: {
+    title: "Una canción",
+    type: "audio",
+    url: "https://DIRECCION-PUBLICA-DEL-AUDIO",
+    caption: "Texto opcional"
+  }
+
+Enlace:
+  12: {
+    title: "Una sorpresa",
+    type: "link",
+    url: "https://sitio-ejemplo.com",
+    description: "Texto que acompaña el enlace",
+    linkText: "Abrir"
+  }
+
+Las direcciones de imagen, video y audio deben ser enlaces públicos directos
+al archivo. No pegues una dirección de una página de vista previa.
+
+MÚSICA
+------
+La canción elegida está integrada mediante el reproductor de YouTube.
+El navegador puede exigir una interacción antes de permitir el sonido.
+La música empieza después de abrir la caja. También hay controles de
+reproducción, silencio y volumen en la escena del libro.
+
+NOTAS IMPORTANTES
+-----------------
+- El repositorio anterior no se modifica.
+- Todos los archivos de esta versión van en la raíz del repositorio nuevo.
+- La imagen árbol-referencia.jpg no es necesaria para esta versión: el árbol
+  de luces se dibuja mediante código y CSS.
+- Las fuentes decorativas se cargan desde Google Fonts; si no hay conexión,
+  se utilizan fuentes alternativas del dispositivo.
+- La reproducción de YouTube requiere conexión a internet.
+- Probá el sitio después de publicarlo, especialmente en el celular.
+- Este paquete es una primera implementación completa del diseño. La
+  apariencia final puede necesitar ajustes después de verla en GitHub Pages
+  en el tamaño real de tu pantalla.
